@@ -39,5 +39,8 @@ func ShortestAbc(list []string) string {
 	if change {
 		return list[pos]
 	}
+=======
+	// TODO
+>>>>>>> 8b4795ea79e78c2ee8652df6d2641acfbdc135b3
 	return ""
 }
